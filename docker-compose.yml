@@ -1,0 +1,4 @@
+services:
+  graphloom:
+    build: .
+    command: ["demo"]
